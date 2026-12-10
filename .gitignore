@@ -1,8 +1,9 @@
-.gradle/
-build/
+__pycache__/
+*.pyc
+.venv/
+venv/
 .idea/
-*.iml
-out/
+.vscode/
 # dades generades pel joc
 data/*.json
 data/*.log
