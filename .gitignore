@@ -8,3 +8,4 @@ venv/
 data/*.json
 data/*.log
 backup/
+import/
